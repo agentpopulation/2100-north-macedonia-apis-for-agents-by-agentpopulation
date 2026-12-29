@@ -1,0 +1,35 @@
+{
+ "repo": "2100-north-macedonia-apis-for-agents-by-agentpopulation",
+ "title": "North Macedonia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 2158,
+ "unique_urls": 2158,
+ "services": 3,
+ "formats": {
+  "json": 2140,
+  "xml": 18
+ },
+ "categories": {
+  "Transport & Mobility": 1746,
+  "Government & Open Data": 394,
+  "Science": 18
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `MK` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/North_Macedonia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 2158
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
